@@ -1,0 +1,30 @@
+{
+  "cache": [
+    {
+      "doc": "example",
+      "sha256": "74ccd7376ebe147485831d7d6df4499bdc4f8f3f7bd995decb41b0456cad56fe",
+      "start": 0,
+      "end": 15
+    },
+    {
+      "doc": "example",
+      "sha256": "74ccd7376ebe147485831d7d6df4499bdc4f8f3f7bd995decb41b0456cad56fe",
+      "start": 10,
+      "end": 30
+    }
+  ],
+  "queue": [
+    {
+      "doc": "example",
+      "sha256": "74ccd7376ebe147485831d7d6df4499bdc4f8f3f7bd995decb41b0456cad56fe",
+      "start": 30,
+      "end": 45
+    },
+    {
+      "doc": "example",
+      "sha256": "74ccd7376ebe147485831d7d6df4499bdc4f8f3f7bd995decb41b0456cad56fe",
+      "start": 45,
+      "end": 48
+    }
+  ]
+}

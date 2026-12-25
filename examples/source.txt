@@ -1,0 +1,1 @@
+A cache stores prior results. A queue holds pending requests. A retry can repeat a failed request.
